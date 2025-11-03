@@ -2,4 +2,6 @@
 
 .env
 
+**/token.json
+
 TODO.md
